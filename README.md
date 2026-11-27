@@ -83,6 +83,11 @@ MCP, and a dry-run end to end through the real filesystem MCP server (skipped wh
 | `mcp_agent.secrets.yaml.example` | API key template |
 | `sample_payloads/` | 11 fictional records (`make_samples.py` regenerates them) |
 
+## Related
+
+- Free in-browser tool for inspecting webhook payloads: [Webhook JSON Workbench](https://quietstack-labs.github.io/webhook-json-workbench/)
+- More MCP automation templates (paid): [MCP Automation Starter Kit](https://playmaster72.gumroad.com/l/mcp-automation-starter) · [MCP Support & Quote Starter Kit](https://playmaster72.gumroad.com/l/mcp-support-quote-starter)
+
 ## License
 
 MIT
