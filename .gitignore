@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+mcp_agent.secrets.yaml
+.env
+logs/
+reports/*.md
+!reports/.gitkeep
+
+APPLICATION.md
+reports/

@@ -1,0 +1,26 @@
+{
+  "source": "github",
+  "delivery": {
+    "event": "pull_request",
+    "received_at": "2025-11-27T09:15:02Z",
+    "attempt": 7,
+    "status_code": 503,
+    "response_body": "upstream connect error or disconnect/reset",
+    "signature_verified": true
+  },
+  "headers": {
+    "X-GitHub-Event": "pull_request",
+    "X-Hub-Signature-256": "sha256=fictional"
+  },
+  "body": {
+    "action": "opened",
+    "number": 42,
+    "pull_request": {
+      "id": 900001,
+      "title": "Fix typo in docs"
+    },
+    "repository": {
+      "full_name": "example-org/fictional-repo"
+    }
+  }
+}

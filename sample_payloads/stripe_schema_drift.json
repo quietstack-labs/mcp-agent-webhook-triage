@@ -1,0 +1,26 @@
+{
+  "source": "stripe",
+  "delivery": {
+    "event": "payment_intent.succeeded",
+    "received_at": "2025-11-27T09:15:02Z",
+    "attempt": 2,
+    "status_code": 500,
+    "response_body": "TypeError: amount must be int",
+    "signature_verified": true
+  },
+  "headers": {
+    "Stripe-Signature": "t=1764201600,v1=fictional"
+  },
+  "body": {
+    "id": "evt_1Qfict0003",
+    "type": "payment_intent.succeeded",
+    "created": 1764201600,
+    "data": {
+      "object": {
+        "id": "pi_fict_001",
+        "amount": "4200",
+        "currency": "usd"
+      }
+    }
+  }
+}

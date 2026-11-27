@@ -1,0 +1,24 @@
+# mcp-agent configuration for the webhook triage demo.
+# API keys do NOT go here -- copy mcp_agent.secrets.yaml.example to
+# mcp_agent.secrets.yaml (git-ignored) and fill them in.
+execution_engine: asyncio
+
+logger:
+  transports: [console]
+  level: warning
+  progress_display: false
+
+mcp:
+  servers:
+    # The standard filesystem MCP server. The allowed directories (input and
+    # output folders) are appended to `args` at runtime by webhook_triage/agent.py.
+    filesystem:
+      command: "npx"
+      args: ["-y", "@modelcontextprotocol/server-filesystem"]
+
+# Pick the provider with `--provider anthropic|openai`; the model comes from here.
+anthropic:
+  default_model: claude-sonnet-4-20250514
+
+openai:
+  default_model: gpt-4o-mini

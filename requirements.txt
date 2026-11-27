@@ -1,0 +1,4 @@
+# Tested with mcp-agent 0.2.6. mcp 2.x removed APIs mcp-agent 0.2.6 imports, so keep mcp<2.
+mcp-agent[anthropic,openai]==0.2.6
+mcp<2
+pytest>=8
