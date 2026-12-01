@@ -86,7 +86,7 @@ MCP, and a dry-run end to end through the real filesystem MCP server (skipped wh
 ## Related
 
 - Free in-browser tool for inspecting webhook payloads: [Webhook JSON Workbench](https://quietstack-labs.github.io/webhook-json-workbench/)
-- More MCP automation templates (paid): [MCP Automation Starter Kit](https://playmaster72.gumroad.com/l/mcp-automation-starter) · [MCP Support & Quote Starter Kit](https://playmaster72.gumroad.com/l/mcp-support-quote-starter)
+- More MCP automation templates (paid): [MCP Support & Quote Starter Kit ($49)](https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter) · [MCP Support & Quote Starter Kit](https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter)
 
 ## License
 
